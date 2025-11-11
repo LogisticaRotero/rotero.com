@@ -1,0 +1,185 @@
+<!doctype html>
+<html>
+	<head>
+		<title>
+			WLS ROTERO
+		</title>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="shortcut icon" href="imagenes/logo/transparente.png" type="image/x-icon">
+		<link rel="stylesheet" href="servicios.css" type="text/css">
+	</head>
+	<body>
+ <nav class="navbar">
+    <header id="navbar" class="navbar">
+    <div class="nav-left">
+          <div class="logo">
+      <a href="index.html"><img src="imagen/transparente.png" class="logo"></a>
+    </div>
+      <a href="servicios.html" class="nav-button">Servicios</a>
+      <a href="unidades.html" class="nav-button">Unidades</a>
+    </div>
+
+    <div class="nav-right">
+      <a href="cotizacion-section" class="nav-button active">Contacto</a>
+    </div>
+    </header>
+  </nav>
+
+
+<div class="hero">
+   <div class="overlay">
+    <div>
+      <div class="hero-text">
+        Tu carga, nuestra misión:
+        eficiencia, seguridad y cobertura global
+      </div>
+      <div class="sub-text">Líderes en soluciones logísticas</div>
+    </div>
+    </div>
+  </div>
+
+  <section class="servicios">
+  <div class="card animate-on-scroll img1">
+    <img src="imagen/impoexpo.jpg" alt="Contenedores">
+    <h3>Importaciones y Exportaciones.</h3>
+    <p>Cargas Nacionales e Internacionales. Logística optimizada dentro del país y cobertura global.</p>
+  </div>
+
+  <div class="card animate-on-scroll img2">
+    <img src="imagen/hazmat.jpg" alt="Material HAZMAT">
+    <h3>Material HAZMAT.</h3>
+    <p>Manejo seguro, cumplimiento normativo y protocolos estrictos. Prácticas sostenibles.</p>
+  </div>
+
+  <div class="card animate-on-scroll img3">
+    <img src="imagen/isotanque.png" alt="Isotanques">
+    <h3>ISOTANQUES.</h3>
+    <p>Transporte especializado de líquidos y gases en contenedores diseñados para máxima protección.</p>
+  </div>
+</section>
+
+  <section class="servicios-2">
+  <div class="card animate-on-scroll img1">
+    <img src="imagen/carga general.avif" alt="Carga General">
+    <h3>Carga General</h3>
+    <p>Cargas Nacionales e Internacionales. Logística optimizada dentro del país y cobertura global.</p>
+  </div>
+
+  <div class="card animate-on-scroll img2">
+    <img src="imagen/sobredi.jpg" alt="Sobredimensionada">
+    <h3>Carga Sobredimensionada</h3>
+    <p>Manejo seguro, cumplimiento normativo y protocolos estrictos. Prácticas sostenibles.</p>
+  </div>
+
+  <div class="card animate-on-scroll img3">
+    <img src="imagen/almacenaje.jpg" alt="Almacenamiento">
+    <h3>Almacenaje</h3>
+    <p>Transporte especializado de líquidos y gases en contenedores diseñados para máxima protección.</p>
+  </div>
+</section>
+<section class="uns">
+  <h2 class="titulo-seccion">Nuestros UNS</h2>
+  <p class="descripcion-seccion">
+    Aquí puedes consultar y descargar el documento completo en formato PDF.
+  </p>
+  <a href="imagen/Nuestros UNS .pdf" class="btn-descarga" download>
+    📄 Descargar PDF
+  </a>
+</section>
+
+  <section class="cotizacion-section" id="cotiza">
+  <div class="form-container">
+    <div class="form-left">
+      <h2>Cotiza tu próximo envío con<br>los expertos en logística especializada</h2>
+      <form action="" method="POST">
+        <div class="input-group">
+          <input type="text" name="firstName" placeholder="First Name *" required>
+          <input type="text" name="lastName" placeholder="Last Name *" required>
+        </div>
+        <div class="input-group">
+          <input type="tel" name="phone" placeholder="Phone *" required>
+          <input type="text" name="address" placeholder="Address">
+        </div>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+    <div class="form-right">
+      <video autoplay muted loop playsinline>
+        <source src="imagen/cotizacion.mp4" type="video/mp4">
+      </video>
+</section>
+
+  <footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="unidades.html">Unidades</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Legal Pages</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Accessibility Statement</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h4>Contact</h4>
+      <p>
+    <a href="https://wa.me/5548670305" target="_blank" rel="noopener noreferrer">
+      +55 48 67 03 05
+    </a>
+  </p>
+      <p><a href="mailto:fatzin@logistica-rotero.com">fatzin@logistica-rotero.com</a></p>
+    
+        <p>
+    <a href="https://wa.me/5548670305" >
+      
+    </a>
+  </p>
+    </div>
+
+    <div class="footer-column right-button">
+      <button onclick="document.getElementById('cotiza').scrollIntoView({ behavior: 'smooth' })">Cotiza</button>
+    </div>
+  </div>
+  <div class="PIE">
+    WLS ROTERO S.A DE C.V 2035
+  </div>
+</footer>
+
+<script>
+  const elements = document.querySelectorAll('.animate-on-scroll');
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.3 });
+
+  elements.forEach(el => observer.observe(el));
+</script>
+
+<script>
+  window.addEventListener('scroll', function () {
+    const navbar = document.getElementById('navbar');
+    if (window.scrollY > 50) {
+      navbar.classList.add('scrolled');
+    } else {
+      navbar.classList.remove('scrolled');
+    }
+  });
+</script>
+
+    </body>
+</html>
